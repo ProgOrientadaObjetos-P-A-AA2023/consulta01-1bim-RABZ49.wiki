@@ -788,12 +788,8 @@ Métodos de   clase | Los métodos   de clase en Java se definen mediante la pal
 </html>
 
 
-Información obtenida de: [click aqui](https://docs.oracle.com/en/java/)
-
-Información obtenida de: [click aqui](https://docs.python.org/3/tutorial/index.html)
-
-Información obtenida de: [click aqui](https://docs.oracle.com/javase/tutorial/java/concepts/index.html)
-
-Información obtenida de: [click aqui](https://realpython.com/python3-object-oriented-programming/)
-
-Información obtenida de: [click aqui](https://realpython.com/java-vs-python/)
+* Información obtenida de: [click aqui](https://docs.oracle.com/en/java/)
+* Información obtenida de: [click aqui](https://docs.python.org/3/tutorial/index.html)
+* Información obtenida de: [click aqui](https://docs.oracle.com/javase/tutorial/java/concepts/index.html)
+* Información obtenida de: [click aqui](https://realpython.com/python3-object-oriented-programming/)
+* Información obtenida de: [click aqui](https://realpython.com/java-vs-python/)
