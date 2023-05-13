@@ -13,6 +13,6 @@ En este ejemplo, la clase Persona tiene un atributo llamado "nombre" y un métod
 
 
 
-Información tomada de: [click aqui](https://docs.python.org/3/tutorial/classes.html) 
+* Información tomada de: [click aqui](https://docs.python.org/3/tutorial/classes.html) 
 
-Ejemplo tomado de: [click aqui](https://www.w3schools.com/python/python_classes.asp) 
+* Ejemplo tomado de: [click aqui](https://www.w3schools.com/python/python_classes.asp) 
