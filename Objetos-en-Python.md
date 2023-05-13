@@ -10,3 +10,4 @@ Un ejemplo de creación de un objeto en Python podría ser el siguiente:
 En este ejemplo, se define una clase de objeto llamada "Perro" que tiene dos propiedades ("nombre" y "edad") y un método llamado "ladrar". Luego se crea un objeto "mi_perro" de la clase "Perro" y se accede a sus propiedades y métodos.
 
 información tomada de: [https://docs.python.org/3/tutorial/classes.html](https://docs.python.org/3/tutorial/classes.html)
+información tomada de: https://docs.python.org/3/reference/datamodel.html#special-method-names
