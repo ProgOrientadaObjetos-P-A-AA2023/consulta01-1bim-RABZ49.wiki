@@ -8,5 +8,7 @@ Ejemplo:
 
 En este ejemplo, se define una clase "Persona" que tiene dos propiedades: "nombre" y "edad". El constructor de la clase toma dos parámetros, "nombre" y "edad", y utiliza estos parámetros para establecer las propiedades "nombre" y "edad" del objeto que se está creando. Luego se crea un objeto "persona1" de la clase "Persona" y se imprimen sus propiedades.
 
-Información obtenida de: https://docs.python.org/3/tutorial/classes.html#class-objects
-Ejemplo obtenido de: https://www.programiz.com/python-programming/methods/built-in/__init__
+Información obtenida de: [click aqui](https://docs.python.org/3/tutorial/classes.html#class-objects)
+
+
+Información obtenida de: [click aqui](https://realpython.com/python3-object-oriented-programming/#initialization-constructors)
